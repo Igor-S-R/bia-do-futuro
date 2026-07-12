@@ -1,0 +1,2 @@
+# Projeto desenvolvido em Python
+# Não possui dependências externas
